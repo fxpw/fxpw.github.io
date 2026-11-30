@@ -199,8 +199,8 @@
       }
     },
     {
-      "date": "2026-11-29",
-      "source": "https://github.com/fxpw/fxpw/blob/a1fe8a438fa725451867c8b5968a1a6c54e9fccc/github-metrics.svg",
+      "date": "2026-11-30",
+      "source": "https://github.com/fxpw/fxpw/blob/264cb50f5c1208ca64fa737881260103c95ae314/github-metrics.svg",
       "values": {
         "totalRepos": 309,
         "totalStars": 133,
@@ -210,36 +210,18 @@
         "followers": 77,
         "following": 30,
         "commits": 16428,
-        "pullRequestsOpened": 3128,
-        "pullRequestsReviewed": 2517,
-        "issues": 4596,
-        "issueComments": 8639,
-        "currentStreak": 65,
+        "pullRequestsOpened": 3134,
+        "pullRequestsReviewed": 2518,
+        "issues": 4603,
+        "issueComments": 8681,
+        "currentStreak": 66,
         "longestStreak": 220,
         "highestCommitsPerDay": 254,
-        "averageCommitsPerDay": 39.87
+        "averageCommitsPerDay": 40.07
       }
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-16",
-      "source": "https://github.com/fxpw/fxpw/blob/a762c89cc4a3fa1f999721891270d69136b70d7a/github-metrics.svg",
-      "values": {
-        "totalRepos": 307,
-        "followers": 76,
-        "following": 30,
-        "commits": 15795,
-        "pullRequestsOpened": 2918,
-        "pullRequestsReviewed": 2442,
-        "issues": 4477,
-        "issueComments": 7713,
-        "currentStreak": 52,
-        "longestStreak": 220,
-        "highestCommitsPerDay": 254,
-        "averageCommitsPerDay": 38.16
-      }
-    },
     {
       "date": "2026-11-17",
       "source": "https://github.com/fxpw/fxpw/blob/9ee2f6455e5b3b688e3aab9045a52e91ce7d3213/github-metrics.svg",
@@ -520,6 +502,28 @@
         "longestStreak": 220,
         "highestCommitsPerDay": 254,
         "averageCommitsPerDay": 39.87
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "source": "https://github.com/fxpw/fxpw/blob/264cb50f5c1208ca64fa737881260103c95ae314/github-metrics.svg",
+      "values": {
+        "totalRepos": 309,
+        "totalStars": 133,
+        "forks": 192,
+        "releases": 324,
+        "watchers": 146,
+        "followers": 77,
+        "following": 30,
+        "commits": 16428,
+        "pullRequestsOpened": 3134,
+        "pullRequestsReviewed": 2518,
+        "issues": 4603,
+        "issueComments": 8681,
+        "currentStreak": 66,
+        "longestStreak": 220,
+        "highestCommitsPerDay": 254,
+        "averageCommitsPerDay": 40.07
       }
     }
   ]
