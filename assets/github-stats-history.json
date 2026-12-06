@@ -203,51 +203,29 @@
       }
     },
     {
-      "date": "2026-12-05",
-      "source": "https://github.com/fxpw/fxpw/blob/99051de2ebab9dd0c90941c76ce0ea7ae2cba91f/github-metrics.svg",
+      "date": "2026-12-06",
+      "source": "https://github.com/fxpw/fxpw/blob/5caf745822cc2c2f575e0bd44cf78a3c43e97b25/github-metrics.svg",
       "values": {
         "totalRepos": 309,
         "totalStars": 135,
-        "forks": 192,
-        "releases": 336,
+        "forks": 193,
+        "releases": 337,
         "watchers": 146,
         "followers": 77,
         "following": 30,
-        "commits": 16735,
-        "pullRequestsOpened": 3168,
+        "commits": 16744,
+        "pullRequestsOpened": 3172,
         "pullRequestsReviewed": 2586,
-        "issues": 4618,
-        "issueComments": 9030,
-        "currentStreak": 71,
+        "issues": 4623,
+        "issueComments": 9051,
+        "currentStreak": 72,
         "longestStreak": 220,
         "highestCommitsPerDay": 254,
-        "averageCommitsPerDay": 40.68
+        "averageCommitsPerDay": 40.62
       }
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-22",
-      "source": "https://github.com/fxpw/fxpw/blob/9374c6a430a5bac653b030d9fc90b22475f3d0f2/github-metrics.svg",
-      "values": {
-        "totalRepos": 308,
-        "totalStars": 131,
-        "forks": 190,
-        "releases": 323,
-        "watchers": 145,
-        "followers": 76,
-        "following": 30,
-        "commits": 16121,
-        "pullRequestsOpened": 3001,
-        "pullRequestsReviewed": 2481,
-        "issues": 4528,
-        "issueComments": 8121,
-        "currentStreak": 58,
-        "longestStreak": 220,
-        "highestCommitsPerDay": 254,
-        "averageCommitsPerDay": 38.91
-      }
-    },
     {
       "date": "2026-11-23",
       "source": "https://github.com/fxpw/fxpw/blob/31f384f9841070d7b5129f4dd284c3b053a8c1e6/github-metrics.svg",
@@ -532,6 +510,28 @@
         "longestStreak": 220,
         "highestCommitsPerDay": 254,
         "averageCommitsPerDay": 40.68
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "source": "https://github.com/fxpw/fxpw/blob/5caf745822cc2c2f575e0bd44cf78a3c43e97b25/github-metrics.svg",
+      "values": {
+        "totalRepos": 309,
+        "totalStars": 135,
+        "forks": 193,
+        "releases": 337,
+        "watchers": 146,
+        "followers": 77,
+        "following": 30,
+        "commits": 16744,
+        "pullRequestsOpened": 3172,
+        "pullRequestsReviewed": 2586,
+        "issues": 4623,
+        "issueComments": 9051,
+        "currentStreak": 72,
+        "longestStreak": 220,
+        "highestCommitsPerDay": 254,
+        "averageCommitsPerDay": 40.62
       }
     }
   ]
